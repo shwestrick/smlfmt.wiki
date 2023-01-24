@@ -1,3 +1,4 @@
+The `src/` directory is structured as follows.
 ```
 src/
 │
