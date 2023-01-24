@@ -1,8 +1,3 @@
-**(Work in progress)**
-
-Here we describe how `smlfmt` is implemented, which should be useful for contributors.
-
-A quick overview of the `src/` directory:
 ```
 src/
 │
